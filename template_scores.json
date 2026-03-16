@@ -1,0 +1,50 @@
+[
+  {
+    "template": "template_clean_mint",
+    "path": "templates/template_clean_mint.pptx",
+    "total": 32.5,
+    "breakdown": {
+      "layout_coverage": 10.0,
+      "content_capacity": 0.0,
+      "feature_support": 20.0,
+      "layout_variety": 2.5,
+      "placeholder_fidelity": 0.0
+    },
+    "layout_count": 9,
+    "unique_labels": [
+      "two_column"
+    ]
+  },
+  {
+    "template": "template_forest",
+    "path": "templates/template_forest.pptx",
+    "total": 32.5,
+    "breakdown": {
+      "layout_coverage": 10.0,
+      "content_capacity": 0.0,
+      "feature_support": 20.0,
+      "layout_variety": 2.5,
+      "placeholder_fidelity": 0.0
+    },
+    "layout_count": 9,
+    "unique_labels": [
+      "two_column"
+    ]
+  },
+  {
+    "template": "template_midnight_violet",
+    "path": "templates/template_midnight_violet.pptx",
+    "total": 32.5,
+    "breakdown": {
+      "layout_coverage": 10.0,
+      "content_capacity": 0.0,
+      "feature_support": 20.0,
+      "layout_variety": 2.5,
+      "placeholder_fidelity": 0.0
+    },
+    "layout_count": 9,
+    "unique_labels": [
+      "two_column"
+    ]
+  }
+]

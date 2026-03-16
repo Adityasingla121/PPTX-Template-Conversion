@@ -1,0 +1,437 @@
+[
+  {
+    "slide_index": 0,
+    "slide_title": "",
+    "body_text": [
+      "MARKETING STRATEGY",
+      "Marketing",
+      "Strategy 2025",
+      "A data-driven growth plan for brand awareness,",
+      "demand generation, and market expansion.",
+      "Q1 2025  |  Strategy Team  |  Confidential",
+      "Marketing Strategy 2025",
+      "A data-driven growth plan for brand awareness, demand generation, and market expansion."
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "MARKETING STRATEGY"
+      },
+      {
+        "level": 0,
+        "text": "Marketing"
+      },
+      {
+        "level": 0,
+        "text": "Strategy 2025"
+      },
+      {
+        "level": 0,
+        "text": "A data-driven growth plan for brand awareness,"
+      },
+      {
+        "level": 0,
+        "text": "demand generation, and market expansion."
+      },
+      {
+        "level": 0,
+        "text": "Q1 2025  |  Strategy Team  |  Confidential"
+      },
+      {
+        "level": 0,
+        "text": "Marketing Strategy 2025"
+      },
+      {
+        "level": 0,
+        "text": "A data-driven growth plan for brand awareness, demand generation, and market expansion."
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": [
+      {
+        "text": "MARKETING STRATEGY",
+        "left": 2.29,
+        "top": 3.3,
+        "width": 17.78,
+        "height": 1.02
+      },
+      {
+        "text": "Marketing\nStrategy 2025",
+        "left": 2.29,
+        "top": 4.7,
+        "width": 21.59,
+        "height": 7.11
+      },
+      {
+        "text": "A data-driven growth plan for brand awareness,\ndemand generation, and market expansion.",
+        "left": 2.29,
+        "top": 12.32,
+        "width": 19.05,
+        "height": 2.79
+      },
+      {
+        "text": "Q1 2025  |  Strategy Team  |  Confidential",
+        "left": 1.02,
+        "top": 17.48,
+        "width": 30.48,
+        "height": 0.89
+      },
+      {
+        "text": "Marketing Strategy 2025",
+        "left": 0.25,
+        "top": 0.13,
+        "width": 22.86,
+        "height": 0.76
+      },
+      {
+        "text": "A data-driven growth plan for brand awareness, demand generation, and market expansion.",
+        "left": 0.25,
+        "top": 0.89,
+        "width": 22.86,
+        "height": 0.76
+      }
+    ]
+  },
+  {
+    "slide_index": 1,
+    "slide_title": "",
+    "body_text": [
+      "What We Will Cover",
+      "Market Research",
+      "Deep dive into customer segments, competitive landscape, and emerging market opportunities.",
+      "Campaign Planning",
+      "Multi-channel campaign design across digital, events, content, and partner channels.",
+      "Measurement & ROI",
+      "KPI framework tracking pipeline, CAC, conversion rates, NPS, and marketing ROI."
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "What We Will Cover"
+      },
+      {
+        "level": 0,
+        "text": "Market Research"
+      },
+      {
+        "level": 0,
+        "text": "Deep dive into customer segments, competitive landscape, and emerging market opportunities."
+      },
+      {
+        "level": 0,
+        "text": "Campaign Planning"
+      },
+      {
+        "level": 0,
+        "text": "Multi-channel campaign design across digital, events, content, and partner channels."
+      },
+      {
+        "level": 0,
+        "text": "Measurement & ROI"
+      },
+      {
+        "level": 0,
+        "text": "KPI framework tracking pipeline, CAC, conversion rates, NPS, and marketing ROI."
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": []
+  },
+  {
+    "slide_index": 2,
+    "slide_title": "",
+    "body_text": [
+      "1 Market Research",
+      "Understanding who our customers are and what the competitive landscape looks like."
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "1 Market Research"
+      },
+      {
+        "level": 0,
+        "text": "Understanding who our customers are and what the competitive landscape looks like."
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": []
+  },
+  {
+    "slide_index": 3,
+    "slide_title": "",
+    "body_text": [
+      "Customer Segmentation",
+      "Four distinct customer segments have been identified through firmographic analysis, behavioral data, and lifetime value modeling. Enterprise accounts (250+ employees) represent 60% of ARR but only 15% of customer count. SMB accounts activate faster and drive word-of-mouth growth. Each segment requires a dedicated messaging framework and budget allocation."
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "Customer Segmentation"
+      },
+      {
+        "level": 0,
+        "text": "Four distinct customer segments have been identified through firmographic analysis, behavioral data, and lifetime value modeling. Enterprise accounts (250+ employees) represent 60% of ARR but only 15% of customer count. SMB accounts activate faster and drive word-of-mouth growth. Each segment requires a dedicated messaging framework and budget allocation."
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": []
+  },
+  {
+    "slide_index": 4,
+    "slide_title": "",
+    "body_text": [
+      "Competitive Landscape",
+      "Direct Competitors",
+      "Three well-funded players hold 60% of mid-market. We outperform on support response time, native integrations, and time-to-value.",
+      "Indirect Competitors",
+      "Spreadsheet workflows and custom-built tools account for 25% of TAM. Winning them requires strong ROI storytelling and low-friction onboarding."
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "Competitive Landscape"
+      },
+      {
+        "level": 0,
+        "text": "Direct Competitors"
+      },
+      {
+        "level": 0,
+        "text": "Three well-funded players hold 60% of mid-market. We outperform on support response time, native integrations, and time-to-value."
+      },
+      {
+        "level": 0,
+        "text": "Indirect Competitors"
+      },
+      {
+        "level": 0,
+        "text": "Spreadsheet workflows and custom-built tools account for 25% of TAM. Winning them requires strong ROI storytelling and low-friction onboarding."
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": []
+  },
+  {
+    "slide_index": 5,
+    "slide_title": "",
+    "body_text": [
+      "Campaign Channels",
+      "Paid Search",
+      "Google and Bing targeting high-intent keywords. $120K budget, CPC target under $8.",
+      "Content & SEO",
+      "60 long-form articles per quarter targeting 40 priority keywords with DR 50+ backlinks.",
+      "Paid Social",
+      "LinkedIn ABM for VP+ titles in ICP. Meta retargeting for mid-funnel nurture sequences.",
+      "Field Events",
+      "6 regional roundtables and 2 conference sponsorships targeting 200 qualified attendees each."
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "Campaign Channels"
+      },
+      {
+        "level": 0,
+        "text": "Paid Search"
+      },
+      {
+        "level": 0,
+        "text": "Google and Bing targeting high-intent keywords. $120K budget, CPC target under $8."
+      },
+      {
+        "level": 0,
+        "text": "Content & SEO"
+      },
+      {
+        "level": 0,
+        "text": "60 long-form articles per quarter targeting 40 priority keywords with DR 50+ backlinks."
+      },
+      {
+        "level": 0,
+        "text": "Paid Social"
+      },
+      {
+        "level": 0,
+        "text": "LinkedIn ABM for VP+ titles in ICP. Meta retargeting for mid-funnel nurture sequences."
+      },
+      {
+        "level": 0,
+        "text": "Field Events"
+      },
+      {
+        "level": 0,
+        "text": "6 regional roundtables and 2 conference sponsorships targeting 200 qualified attendees each."
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": []
+  },
+  {
+    "slide_index": 6,
+    "slide_title": "",
+    "body_text": [
+      "Marketing Leadership",
+      "Sarah Chen",
+      "VP of Marketing — Brand, demand gen, and partner marketing. 12 years B2B SaaS.",
+      "Marcus Reid",
+      "Head of Growth — Paid acquisition, SEO, and conversion optimisation across all channels.",
+      "Priya Sharma",
+      "Content Director — Editorial strategy, thought leadership, and customer storytelling."
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "Marketing Leadership"
+      },
+      {
+        "level": 0,
+        "text": "Sarah Chen"
+      },
+      {
+        "level": 0,
+        "text": "VP of Marketing — Brand, demand gen, and partner marketing. 12 years B2B SaaS."
+      },
+      {
+        "level": 0,
+        "text": "Marcus Reid"
+      },
+      {
+        "level": 0,
+        "text": "Head of Growth — Paid acquisition, SEO, and conversion optimisation across all channels."
+      },
+      {
+        "level": 0,
+        "text": "Priya Sharma"
+      },
+      {
+        "level": 0,
+        "text": "Content Director — Editorial strategy, thought leadership, and customer storytelling."
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": []
+  },
+  {
+    "slide_index": 7,
+    "slide_title": "",
+    "body_text": [
+      "Go-to-Market Process",
+      "Awareness",
+      "Paid and organic content drives top-of-funnel traffic and brand recall across target accounts.",
+      "Consideration",
+      "Webinars, case studies, and comparison guides move prospects into active evaluation.",
+      "Decision",
+      "Sales-aligned nurture, ROI calculators, and proof-of-concept offers accelerate deal close.",
+      "Expansion",
+      "Customer marketing drives upsell, cross-sell, and referral revenue post-acquisition."
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "Go-to-Market Process"
+      },
+      {
+        "level": 0,
+        "text": "Awareness"
+      },
+      {
+        "level": 0,
+        "text": "Paid and organic content drives top-of-funnel traffic and brand recall across target accounts."
+      },
+      {
+        "level": 0,
+        "text": "Consideration"
+      },
+      {
+        "level": 0,
+        "text": "Webinars, case studies, and comparison guides move prospects into active evaluation."
+      },
+      {
+        "level": 0,
+        "text": "Decision"
+      },
+      {
+        "level": 0,
+        "text": "Sales-aligned nurture, ROI calculators, and proof-of-concept offers accelerate deal close."
+      },
+      {
+        "level": 0,
+        "text": "Expansion"
+      },
+      {
+        "level": 0,
+        "text": "Customer marketing drives upsell, cross-sell, and referral revenue post-acquisition."
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": []
+  },
+  {
+    "slide_index": 8,
+    "slide_title": "",
+    "body_text": [
+      "Get In Touch",
+      "123 Strategy Ave, San Francisco, CA 94105",
+      "+1 (415) 000-1234",
+      "marketing@company.com",
+      "@companymarketing",
+      "www.company.com/marketing"
+    ],
+    "bullets": [
+      {
+        "level": 0,
+        "text": "Get In Touch"
+      },
+      {
+        "level": 0,
+        "text": "123 Strategy Ave, San Francisco, CA 94105"
+      },
+      {
+        "level": 0,
+        "text": "+1 (415) 000-1234"
+      },
+      {
+        "level": 0,
+        "text": "marketing@company.com"
+      },
+      {
+        "level": 0,
+        "text": "@companymarketing"
+      },
+      {
+        "level": 0,
+        "text": "www.company.com/marketing"
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "layout_name": "DEFAULT",
+    "placeholders": [],
+    "text_boxes": []
+  }
+]
